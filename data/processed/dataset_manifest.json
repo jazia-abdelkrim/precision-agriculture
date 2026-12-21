@@ -1,0 +1,100 @@
+{
+  "source_file": "precision_agriculture_dataset.csv",
+  "source_sha256": "f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2",
+  "n_rows": 15000,
+  "n_raw_columns": 32,
+  "data_clean_columns": [
+    "row_id",
+    "timestamp",
+    "environmental_condition",
+    "crop_type",
+    "growth_stage",
+    "air_temperature_c",
+    "relative_humidity_pct",
+    "soil_temperature_c",
+    "soil_moisture_pct",
+    "soil_ph",
+    "soil_ec_ds_m",
+    "nitrogen_mg_kg",
+    "phosphorus_mg_kg",
+    "potassium_mg_kg",
+    "atmospheric_pressure_hpa",
+    "solar_radiation_w_m2",
+    "light_intensity_lux",
+    "wind_speed_m_s",
+    "wind_direction_deg",
+    "rainfall_mm",
+    "leaf_wetness_pct",
+    "co2_ppm",
+    "evapotranspiration_mm",
+    "battery_level_pct",
+    "signal_strength_dbm",
+    "sensor_status"
+  ],
+  "data_metadata_columns": [
+    "row_id",
+    "sensor_node_id",
+    "field_zone",
+    "latitude",
+    "longitude",
+    "irrigation_status",
+    "irrigation_amount_l",
+    "water_flow_rate_l_min"
+  ],
+  "target": "environmental_condition",
+  "classes": {
+    "Optimal": 6383,
+    "Dry_Stress": 3557,
+    "Adverse": 3361,
+    "High_Humidity": 1094,
+    "Heat_Stress": 605
+  },
+  "predictors": {
+    "numeric": [
+      "air_temperature_c",
+      "relative_humidity_pct",
+      "soil_temperature_c",
+      "soil_moisture_pct",
+      "soil_ph",
+      "soil_ec_ds_m",
+      "nitrogen_mg_kg",
+      "phosphorus_mg_kg",
+      "potassium_mg_kg",
+      "atmospheric_pressure_hpa",
+      "solar_radiation_w_m2",
+      "light_intensity_lux",
+      "wind_speed_m_s",
+      "wind_direction_deg",
+      "rainfall_mm",
+      "leaf_wetness_pct",
+      "co2_ppm",
+      "evapotranspiration_mm",
+      "battery_level_pct",
+      "signal_strength_dbm"
+    ],
+    "categorical": [
+      "crop_type",
+      "growth_stage",
+      "sensor_status"
+    ]
+  },
+  "excluded_leakage_columns": [
+    "irrigation_status",
+    "irrigation_amount_l",
+    "water_flow_rate_l_min"
+  ],
+  "row_id_definition": "0-based position of the row in the raw CSV (header excluded); unique and never changed",
+  "timestamp_column": "timestamp",
+  "timestamp_range": [
+    "2024-01-01 00:00:00",
+    "2024-11-08 11:30:00"
+  ],
+  "timestamp_frequency": "30min",
+  "timestamp_frequency_check": {
+    "0 days 00:30:00": 14999
+  },
+  "script": "src/make_clean_dataset.py",
+  "script_version": "1.0",
+  "python": "3.12.3",
+  "pandas": "3.0.2"
+}

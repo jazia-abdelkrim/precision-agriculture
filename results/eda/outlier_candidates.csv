@@ -1,0 +1,17 @@
+,iqr_outliers,zscore_gt3
+irrigation_amount_l,3557,251
+water_flow_rate_l_min,3557,211
+rainfall_mm,2192,446
+wind_speed_m_s,468,217
+leaf_wetness_pct,127,57
+soil_ph,124,0
+signal_strength_dbm,110,0
+atmospheric_pressure_hpa,103,22
+soil_ec_ds_m,64,32
+phosphorus_mg_kg,60,17
+battery_level_pct,60,40
+potassium_mg_kg,55,26
+nitrogen_mg_kg,50,25
+co2_ppm,47,11
+soil_moisture_pct,46,10
+relative_humidity_pct,0,2

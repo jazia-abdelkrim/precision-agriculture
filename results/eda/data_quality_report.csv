@@ -1,0 +1,117 @@
+check,column,result,detail
+missing_values,timestamp,0,0.00%
+missing_values,sensor_node_id,0,0.00%
+missing_values,field_zone,0,0.00%
+missing_values,latitude,0,0.00%
+missing_values,longitude,0,0.00%
+missing_values,crop_type,0,0.00%
+missing_values,growth_stage,0,0.00%
+missing_values,air_temperature_c,0,0.00%
+missing_values,relative_humidity_pct,0,0.00%
+missing_values,soil_temperature_c,0,0.00%
+missing_values,soil_moisture_pct,0,0.00%
+missing_values,soil_ph,0,0.00%
+missing_values,soil_ec_ds_m,0,0.00%
+missing_values,nitrogen_mg_kg,0,0.00%
+missing_values,phosphorus_mg_kg,0,0.00%
+missing_values,potassium_mg_kg,0,0.00%
+missing_values,atmospheric_pressure_hpa,0,0.00%
+missing_values,solar_radiation_w_m2,0,0.00%
+missing_values,light_intensity_lux,0,0.00%
+missing_values,wind_speed_m_s,0,0.00%
+missing_values,wind_direction_deg,0,0.00%
+missing_values,rainfall_mm,0,0.00%
+missing_values,leaf_wetness_pct,0,0.00%
+missing_values,co2_ppm,0,0.00%
+missing_values,evapotranspiration_mm,0,0.00%
+missing_values,irrigation_status,0,0.00%
+missing_values,irrigation_amount_l,0,0.00%
+missing_values,water_flow_rate_l_min,0,0.00%
+missing_values,battery_level_pct,0,0.00%
+missing_values,signal_strength_dbm,0,0.00%
+missing_values,sensor_status,0,0.00%
+missing_values,environmental_condition,0,0.00%
+full_row_duplicates,ALL,0,
+duplicated_timestamps,ALL,0,
+duplicated_timestamp_node_zone,ALL,0,
+duplicated_rows_ignoring_timestamp,ALL,0,
+impossible_values,latitude,0,"allowed range [-90, 90]"
+impossible_values,longitude,0,"allowed range [-180, 180]"
+impossible_values,air_temperature_c,0,"allowed range [-50, 60]"
+impossible_values,soil_temperature_c,0,"allowed range [-20, 60]"
+impossible_values,relative_humidity_pct,0,"allowed range [0, 100]"
+impossible_values,soil_moisture_pct,0,"allowed range [0, 100]"
+impossible_values,leaf_wetness_pct,0,"allowed range [0, 100]"
+impossible_values,battery_level_pct,0,"allowed range [0, 100]"
+impossible_values,soil_ph,0,"allowed range [0, 14]"
+impossible_values,soil_ec_ds_m,0,"allowed range [0, None]"
+impossible_values,nitrogen_mg_kg,0,"allowed range [0, None]"
+impossible_values,phosphorus_mg_kg,0,"allowed range [0, None]"
+impossible_values,potassium_mg_kg,0,"allowed range [0, None]"
+impossible_values,atmospheric_pressure_hpa,0,"allowed range [800, 1100]"
+impossible_values,solar_radiation_w_m2,0,"allowed range [0, 1500]"
+impossible_values,light_intensity_lux,0,"allowed range [0, None]"
+impossible_values,wind_speed_m_s,0,"allowed range [0, None]"
+impossible_values,wind_direction_deg,0,"allowed range [0, 360]"
+impossible_values,rainfall_mm,0,"allowed range [0, None]"
+impossible_values,co2_ppm,0,"allowed range [0, None]"
+impossible_values,evapotranspiration_mm,0,"allowed range [0, None]"
+impossible_values,irrigation_amount_l,0,"allowed range [0, None]"
+impossible_values,water_flow_rate_l_min,0,"allowed range [0, None]"
+impossible_values,signal_strength_dbm,0,"allowed range [None, 0]"
+logical_consistency,irrigation_Off_but_amount>0,0,
+logical_consistency,irrigation_On_but_amount==0,0,
+logical_consistency,irrigation_Off_but_flow>0,0,
+logical_consistency,solar==0_but_lux>0,0,
+logical_consistency,solar>0_but_lux==0,0,
+values_at_min_max,relative_humidity_pct,36,"at min=2, at max=34"
+values_at_min_max,soil_temperature_c,48,"at min=47, at max=1"
+values_at_min_max,soil_moisture_pct,137,"at min=131, at max=6"
+values_at_min_max,soil_ph,83,"at min=39, at max=44"
+values_at_min_max,soil_ec_ds_m,57,"at min=56, at max=1"
+values_at_min_max,nitrogen_mg_kg,218,"at min=208, at max=10"
+values_at_min_max,phosphorus_mg_kg,143,"at min=141, at max=2"
+values_at_min_max,potassium_mg_kg,125,"at min=115, at max=10"
+values_at_min_max,atmospheric_pressure_hpa,35,"at min=1, at max=34"
+values_at_min_max,solar_radiation_w_m2,8127,"at min=8126, at max=1"
+values_at_min_max,light_intensity_lux,8178,"at min=8126, at max=52"
+values_at_min_max,rainfall_mm,12809,"at min=12808, at max=1"
+values_at_min_max,co2_ppm,52,"at min=51, at max=1"
+values_at_min_max,irrigation_amount_l,11444,"at min=11443, at max=1"
+values_at_min_max,water_flow_rate_l_min,11445,"at min=11443, at max=2"
+values_at_min_max,battery_level_pct,1269,"at min=3, at max=1266"
+values_at_min_max,signal_strength_dbm,54,"at min=25, at max=29"
+timestamp_sorted,timestamp,1,
+timestamp_intervals,timestamp,14999,{Timedelta('0 days 00:30:00'): 14999}
+dtype,timestamp,object,
+dtype,sensor_node_id,object,
+dtype,field_zone,object,
+dtype,latitude,float64,
+dtype,longitude,float64,
+dtype,crop_type,object,
+dtype,growth_stage,object,
+dtype,air_temperature_c,float64,
+dtype,relative_humidity_pct,float64,
+dtype,soil_temperature_c,float64,
+dtype,soil_moisture_pct,float64,
+dtype,soil_ph,float64,
+dtype,soil_ec_ds_m,float64,
+dtype,nitrogen_mg_kg,float64,
+dtype,phosphorus_mg_kg,float64,
+dtype,potassium_mg_kg,float64,
+dtype,atmospheric_pressure_hpa,float64,
+dtype,solar_radiation_w_m2,float64,
+dtype,light_intensity_lux,float64,
+dtype,wind_speed_m_s,float64,
+dtype,wind_direction_deg,float64,
+dtype,rainfall_mm,float64,
+dtype,leaf_wetness_pct,float64,
+dtype,co2_ppm,float64,
+dtype,evapotranspiration_mm,float64,
+dtype,irrigation_status,object,
+dtype,irrigation_amount_l,float64,
+dtype,water_flow_rate_l_min,float64,
+dtype,battery_level_pct,float64,
+dtype,signal_strength_dbm,float64,
+dtype,sensor_status,object,
+dtype,environmental_condition,object,
