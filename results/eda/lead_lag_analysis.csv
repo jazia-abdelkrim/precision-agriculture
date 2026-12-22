@@ -1,0 +1,851 @@
+x,y,lag_rows,lag_hours,corr,direction,above_noise,selected,interpretation
+air_temperature_c,is_Adverse,-12,-6.0,0.008109816716000862,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Adverse,-11,-5.5,0.012853310311051514,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Adverse,-10,-5.0,0.01555662430994056,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Adverse,-9,-4.5,0.024110007557357743,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Adverse,-8,-4.0,0.02985461445587113,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Adverse,-7,-3.5,0.03785852662226026,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Adverse,-6,-3.0,0.03753577628694804,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Adverse,-5,-2.5,0.048260308747619274,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Adverse,-4,-2.0,0.042219421734638364,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Adverse,-3,-1.5,0.04681429651576479,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Adverse,-2,-1.0,0.047346392909760414,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Adverse,-1,-0.5,0.05122695306858395,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Adverse,0,0.0,0.059886635551219404,same time,True,False,no usable signal
+air_temperature_c,is_Adverse,1,0.5,0.044375273507611106,past,True,False,no usable signal
+air_temperature_c,is_Adverse,2,1.0,0.03675961425729153,past,True,False,no usable signal
+air_temperature_c,is_Adverse,3,1.5,0.04203013581953909,past,True,False,no usable signal
+air_temperature_c,is_Adverse,4,2.0,0.03131119236544352,past,False,False,no usable signal
+air_temperature_c,is_Adverse,5,2.5,0.03148705393104832,past,False,False,no usable signal
+air_temperature_c,is_Adverse,6,3.0,0.02566605595396323,past,False,False,no usable signal
+air_temperature_c,is_Adverse,7,3.5,0.018925634735440146,past,False,False,no usable signal
+air_temperature_c,is_Adverse,8,4.0,0.011861687147685011,past,False,False,no usable signal
+air_temperature_c,is_Adverse,9,4.5,0.013959230161247642,past,False,False,no usable signal
+air_temperature_c,is_Adverse,10,5.0,-0.004502788529737082,past,False,False,no usable signal
+air_temperature_c,is_Adverse,11,5.5,-0.004158902992717669,past,False,False,no usable signal
+air_temperature_c,is_Adverse,12,6.0,-0.004923942179519186,past,False,False,no usable signal
+air_temperature_c,is_Dry_Stress,-12,-6.0,-0.004578625478946661,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Dry_Stress,-11,-5.5,-0.00856836633782183,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Dry_Stress,-10,-5.0,0.0026615872282542336,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Dry_Stress,-9,-4.5,-0.00454077130775474,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Dry_Stress,-8,-4.0,-0.009302742818856692,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Dry_Stress,-7,-3.5,-0.00707470487228473,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Dry_Stress,-6,-3.0,-0.005342220970735456,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Dry_Stress,-5,-2.5,-0.007808798445439623,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Dry_Stress,-4,-2.0,-7.206092403695145e-05,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Dry_Stress,-3,-1.5,-0.010883237381103679,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Dry_Stress,-2,-1.0,-0.0034510610655476208,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Dry_Stress,-1,-0.5,-0.007665278110519392,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Dry_Stress,0,0.0,-0.0020732500847645266,same time,False,False,no usable signal
+air_temperature_c,is_Dry_Stress,1,0.5,-0.00023620559228722468,past,False,False,no usable signal
+air_temperature_c,is_Dry_Stress,2,1.0,0.006847367300927401,past,False,False,no usable signal
+air_temperature_c,is_Dry_Stress,3,1.5,0.0003663999718532432,past,False,False,no usable signal
+air_temperature_c,is_Dry_Stress,4,2.0,-0.00047454018868207216,past,False,False,no usable signal
+air_temperature_c,is_Dry_Stress,5,2.5,0.00694143656587653,past,False,False,no usable signal
+air_temperature_c,is_Dry_Stress,6,3.0,0.012413674572088387,past,False,False,no usable signal
+air_temperature_c,is_Dry_Stress,7,3.5,0.0055368774063713905,past,False,False,no usable signal
+air_temperature_c,is_Dry_Stress,8,4.0,0.004148558404324939,past,False,False,no usable signal
+air_temperature_c,is_Dry_Stress,9,4.5,0.00042299578165074295,past,False,False,no usable signal
+air_temperature_c,is_Dry_Stress,10,5.0,0.008624343539184936,past,False,False,no usable signal
+air_temperature_c,is_Dry_Stress,11,5.5,0.008829066692734621,past,False,False,no usable signal
+air_temperature_c,is_Dry_Stress,12,6.0,0.00553970112034072,past,False,False,no usable signal
+air_temperature_c,is_Heat_Stress,-12,-6.0,-0.003870907730674559,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Heat_Stress,-11,-5.5,0.029007296145417492,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Heat_Stress,-10,-5.0,0.056566457354187694,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Heat_Stress,-9,-4.5,0.0956148200145159,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Heat_Stress,-8,-4.0,0.12005350186021582,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Heat_Stress,-7,-3.5,0.1422388031777463,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Heat_Stress,-6,-3.0,0.1742912238724613,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Heat_Stress,-5,-2.5,0.18979094581567518,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Heat_Stress,-4,-2.0,0.2042266916232085,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Heat_Stress,-3,-1.5,0.22246461508516346,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Heat_Stress,-2,-1.0,0.22689641194698085,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Heat_Stress,-1,-0.5,0.23964284042501746,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_Heat_Stress,0,0.0,0.3495928105775235,same time,True,False,no usable signal
+air_temperature_c,is_Heat_Stress,1,0.5,0.23722590285453407,past,True,True,usable past lag
+air_temperature_c,is_Heat_Stress,2,1.0,0.23495181996762113,past,True,False,no usable signal
+air_temperature_c,is_Heat_Stress,3,1.5,0.22197413451722725,past,True,False,no usable signal
+air_temperature_c,is_Heat_Stress,4,2.0,0.21152139029171185,past,True,False,no usable signal
+air_temperature_c,is_Heat_Stress,5,2.5,0.19274739884967698,past,True,False,no usable signal
+air_temperature_c,is_Heat_Stress,6,3.0,0.16826390061633026,past,True,False,no usable signal
+air_temperature_c,is_Heat_Stress,7,3.5,0.15097787017049874,past,True,False,no usable signal
+air_temperature_c,is_Heat_Stress,8,4.0,0.11969548798095442,past,True,False,no usable signal
+air_temperature_c,is_Heat_Stress,9,4.5,0.1012269014185603,past,True,False,no usable signal
+air_temperature_c,is_Heat_Stress,10,5.0,0.06586806431693765,past,True,False,no usable signal
+air_temperature_c,is_Heat_Stress,11,5.5,0.03503724369140607,past,False,False,no usable signal
+air_temperature_c,is_Heat_Stress,12,6.0,0.0034901036667310177,past,False,False,no usable signal
+air_temperature_c,is_High_Humidity,-12,-6.0,0.004358804710981713,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_High_Humidity,-11,-5.5,-0.0385539856817042,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_High_Humidity,-10,-5.0,-0.07546793122403593,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_High_Humidity,-9,-4.5,-0.11699089085544492,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_High_Humidity,-8,-4.0,-0.14889543352993298,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_High_Humidity,-7,-3.5,-0.188085759205273,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_High_Humidity,-6,-3.0,-0.21392753542073936,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_High_Humidity,-5,-2.5,-0.24452475867554677,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_High_Humidity,-4,-2.0,-0.26681367100438946,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_High_Humidity,-3,-1.5,-0.28465715064950275,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_High_Humidity,-2,-1.0,-0.29293318493671555,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_High_Humidity,-1,-0.5,-0.30515549976033934,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,is_High_Humidity,0,0.0,-0.3078030012700472,same time,True,False,no usable signal
+air_temperature_c,is_High_Humidity,1,0.5,-0.3119537216908163,past,True,True,usable past lag
+air_temperature_c,is_High_Humidity,2,1.0,-0.3014653289892009,past,True,False,no usable signal
+air_temperature_c,is_High_Humidity,3,1.5,-0.28323934598593675,past,True,False,no usable signal
+air_temperature_c,is_High_Humidity,4,2.0,-0.2706070470223588,past,True,False,no usable signal
+air_temperature_c,is_High_Humidity,5,2.5,-0.24085633000459172,past,True,False,no usable signal
+air_temperature_c,is_High_Humidity,6,3.0,-0.228606026578948,past,True,False,no usable signal
+air_temperature_c,is_High_Humidity,7,3.5,-0.18966630073354482,past,True,False,no usable signal
+air_temperature_c,is_High_Humidity,8,4.0,-0.1500770400367684,past,True,False,no usable signal
+air_temperature_c,is_High_Humidity,9,4.5,-0.11887253526356846,past,True,False,no usable signal
+air_temperature_c,is_High_Humidity,10,5.0,-0.08199741117330141,past,True,False,no usable signal
+air_temperature_c,is_High_Humidity,11,5.5,-0.034908061810889277,past,False,False,no usable signal
+air_temperature_c,is_High_Humidity,12,6.0,8.457909688791134e-05,past,False,False,no usable signal
+air_temperature_c,is_Optimal,-12,-6.0,-0.003658204655565998,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Optimal,-11,-5.5,0.0052762776469080066,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Optimal,-10,-5.0,0.0018362188369302802,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Optimal,-9,-4.5,0.00713929506175057,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Optimal,-8,-4.0,0.013451947390864695,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Optimal,-7,-3.5,0.016644394822849316,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Optimal,-6,-3.0,0.016302145409331302,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Optimal,-5,-2.5,0.019321354730374524,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Optimal,-4,-2.0,0.02383766014513365,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Optimal,-3,-1.5,0.03138730245396005,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Optimal,-2,-1.0,0.027161624278375533,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Optimal,-1,-0.5,0.028880457864361168,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,is_Optimal,0,0.0,-0.02540167608934962,same time,False,False,no usable signal
+air_temperature_c,is_Optimal,1,0.5,0.032723817559847705,past,False,False,no usable signal
+air_temperature_c,is_Optimal,2,1.0,0.028452980619403125,past,False,False,no usable signal
+air_temperature_c,is_Optimal,3,1.5,0.02514610907228242,past,False,False,no usable signal
+air_temperature_c,is_Optimal,4,2.0,0.03239691212841668,past,False,False,no usable signal
+air_temperature_c,is_Optimal,5,2.5,0.017700045864284288,past,False,False,no usable signal
+air_temperature_c,is_Optimal,6,3.0,0.0211791298556372,past,False,False,no usable signal
+air_temperature_c,is_Optimal,7,3.5,0.01913966737136164,past,False,False,no usable signal
+air_temperature_c,is_Optimal,8,4.0,0.01783266997862708,past,False,False,no usable signal
+air_temperature_c,is_Optimal,9,4.5,0.010192614600433756,past,False,False,no usable signal
+air_temperature_c,is_Optimal,10,5.0,0.013353571716849297,past,False,False,no usable signal
+air_temperature_c,is_Optimal,11,5.5,0.00037588443269103404,past,False,False,no usable signal
+air_temperature_c,is_Optimal,12,6.0,-0.0020325386862937583,past,False,False,no usable signal
+relative_humidity_pct,is_Adverse,-12,-6.0,-0.002489000599826582,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Adverse,-11,-5.5,-0.016826977769859586,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Adverse,-10,-5.0,-0.025058346209008993,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Adverse,-9,-4.5,-0.025740881420291236,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Adverse,-8,-4.0,-0.021425429614032716,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Adverse,-7,-3.5,-0.026159255785544913,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Adverse,-6,-3.0,-0.036093807392647705,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Adverse,-5,-2.5,-0.03299479949418959,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Adverse,-4,-2.0,-0.047062936884528804,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_Adverse,-3,-1.5,-0.044381421736148924,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_Adverse,-2,-1.0,-0.045216015155977035,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_Adverse,-1,-0.5,-0.040279360046132105,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_Adverse,0,0.0,-0.045123507307217224,same time,True,False,no usable signal
+relative_humidity_pct,is_Adverse,1,0.5,-0.03802011215085793,past,True,False,no usable signal
+relative_humidity_pct,is_Adverse,2,1.0,-0.04051022463111515,past,True,False,no usable signal
+relative_humidity_pct,is_Adverse,3,1.5,-0.035712413621678374,past,False,False,no usable signal
+relative_humidity_pct,is_Adverse,4,2.0,-0.029486569109999493,past,False,False,no usable signal
+relative_humidity_pct,is_Adverse,5,2.5,-0.021286827508156896,past,False,False,no usable signal
+relative_humidity_pct,is_Adverse,6,3.0,-0.025237033123119763,past,False,False,no usable signal
+relative_humidity_pct,is_Adverse,7,3.5,-0.02741415515861179,past,False,False,no usable signal
+relative_humidity_pct,is_Adverse,8,4.0,-0.016117156446100695,past,False,False,no usable signal
+relative_humidity_pct,is_Adverse,9,4.5,-0.004471824961593201,past,False,False,no usable signal
+relative_humidity_pct,is_Adverse,10,5.0,-0.0010858427761137176,past,False,False,no usable signal
+relative_humidity_pct,is_Adverse,11,5.5,0.0031996579502205523,past,False,False,no usable signal
+relative_humidity_pct,is_Adverse,12,6.0,0.012126185821058701,past,False,False,no usable signal
+relative_humidity_pct,is_Dry_Stress,-12,-6.0,-0.0006791907738971755,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Dry_Stress,-11,-5.5,0.007751333156686367,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Dry_Stress,-10,-5.0,-0.002231792336935297,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Dry_Stress,-9,-4.5,0.012035420743321742,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Dry_Stress,-8,-4.0,0.012231648107284531,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Dry_Stress,-7,-3.5,0.006924060223607424,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Dry_Stress,-6,-3.0,0.0030514542455333305,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Dry_Stress,-5,-2.5,0.005154414767469367,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Dry_Stress,-4,-2.0,0.004858115936379054,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Dry_Stress,-3,-1.5,0.003643428111269866,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Dry_Stress,-2,-1.0,0.009822625859809293,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Dry_Stress,-1,-0.5,-0.0002786613849613717,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Dry_Stress,0,0.0,0.003603867059940212,same time,False,False,no usable signal
+relative_humidity_pct,is_Dry_Stress,1,0.5,-0.000896636279714424,past,False,False,no usable signal
+relative_humidity_pct,is_Dry_Stress,2,1.0,-0.005100079128746629,past,False,False,no usable signal
+relative_humidity_pct,is_Dry_Stress,3,1.5,0.0022709331420960274,past,False,False,no usable signal
+relative_humidity_pct,is_Dry_Stress,4,2.0,-0.008697008626067945,past,False,False,no usable signal
+relative_humidity_pct,is_Dry_Stress,5,2.5,-0.0031241906693265362,past,False,False,no usable signal
+relative_humidity_pct,is_Dry_Stress,6,3.0,0.004425290207687775,past,False,False,no usable signal
+relative_humidity_pct,is_Dry_Stress,7,3.5,0.0028605526108103547,past,False,False,no usable signal
+relative_humidity_pct,is_Dry_Stress,8,4.0,-0.0003698224239038633,past,False,False,no usable signal
+relative_humidity_pct,is_Dry_Stress,9,4.5,-0.010975269332340271,past,False,False,no usable signal
+relative_humidity_pct,is_Dry_Stress,10,5.0,-0.007402401087486609,past,False,False,no usable signal
+relative_humidity_pct,is_Dry_Stress,11,5.5,-0.009400062350376548,past,False,False,no usable signal
+relative_humidity_pct,is_Dry_Stress,12,6.0,0.005505687440268629,past,False,False,no usable signal
+relative_humidity_pct,is_Heat_Stress,-12,-6.0,0.005839427030029037,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Heat_Stress,-11,-5.5,-0.02509138627970649,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Heat_Stress,-10,-5.0,-0.04934171446070608,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_Heat_Stress,-9,-4.5,-0.08573433863318017,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_Heat_Stress,-8,-4.0,-0.10860488164621038,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_Heat_Stress,-7,-3.5,-0.11878280648800676,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_Heat_Stress,-6,-3.0,-0.15469533891828266,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_Heat_Stress,-5,-2.5,-0.1754749758154323,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_Heat_Stress,-4,-2.0,-0.18771490762117243,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_Heat_Stress,-3,-1.5,-0.20188447161491757,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_Heat_Stress,-2,-1.0,-0.21272600711726528,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_Heat_Stress,-1,-0.5,-0.21247421486829907,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_Heat_Stress,0,0.0,-0.21135170973352835,same time,True,False,no usable signal
+relative_humidity_pct,is_Heat_Stress,1,0.5,-0.21549255233451436,past,True,True,usable past lag
+relative_humidity_pct,is_Heat_Stress,2,1.0,-0.20805796722697015,past,True,False,no usable signal
+relative_humidity_pct,is_Heat_Stress,3,1.5,-0.2027554718786853,past,True,False,no usable signal
+relative_humidity_pct,is_Heat_Stress,4,2.0,-0.19562030640913036,past,True,False,no usable signal
+relative_humidity_pct,is_Heat_Stress,5,2.5,-0.17388853349044384,past,True,False,no usable signal
+relative_humidity_pct,is_Heat_Stress,6,3.0,-0.14784486437440467,past,True,False,no usable signal
+relative_humidity_pct,is_Heat_Stress,7,3.5,-0.1319372799824229,past,True,False,no usable signal
+relative_humidity_pct,is_Heat_Stress,8,4.0,-0.105619231091418,past,True,False,no usable signal
+relative_humidity_pct,is_Heat_Stress,9,4.5,-0.08170829550602104,past,True,False,no usable signal
+relative_humidity_pct,is_Heat_Stress,10,5.0,-0.05719058009535369,past,True,False,no usable signal
+relative_humidity_pct,is_Heat_Stress,11,5.5,-0.03266603048856715,past,False,False,no usable signal
+relative_humidity_pct,is_Heat_Stress,12,6.0,-0.013530222413417855,past,False,False,no usable signal
+relative_humidity_pct,is_High_Humidity,-12,-6.0,0.004633012197053861,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_High_Humidity,-11,-5.5,0.03297557882056575,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_High_Humidity,-10,-5.0,0.06826282169916374,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_High_Humidity,-9,-4.5,0.10108366546118953,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_High_Humidity,-8,-4.0,0.14077706410275365,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_High_Humidity,-7,-3.5,0.15895882825175156,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_High_Humidity,-6,-3.0,0.19967503021897304,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_High_Humidity,-5,-2.5,0.20842792319078662,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_High_Humidity,-4,-2.0,0.24424866190735103,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_High_Humidity,-3,-1.5,0.2553139393057664,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_High_Humidity,-2,-1.0,0.26980381110640334,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_High_Humidity,-1,-0.5,0.27492576009540926,FUTURE - never a feature,True,False,diagnostic only
+relative_humidity_pct,is_High_Humidity,0,0.0,0.4705854122329937,same time,True,False,no usable signal
+relative_humidity_pct,is_High_Humidity,1,0.5,0.2821848445448476,past,True,True,usable past lag
+relative_humidity_pct,is_High_Humidity,2,1.0,0.27778409515479596,past,True,False,no usable signal
+relative_humidity_pct,is_High_Humidity,3,1.5,0.2533745937707492,past,True,False,no usable signal
+relative_humidity_pct,is_High_Humidity,4,2.0,0.24707966265660744,past,True,False,no usable signal
+relative_humidity_pct,is_High_Humidity,5,2.5,0.21650890387335311,past,True,False,no usable signal
+relative_humidity_pct,is_High_Humidity,6,3.0,0.1952649440394608,past,True,False,no usable signal
+relative_humidity_pct,is_High_Humidity,7,3.5,0.1757329515893368,past,True,False,no usable signal
+relative_humidity_pct,is_High_Humidity,8,4.0,0.14098813477084934,past,True,False,no usable signal
+relative_humidity_pct,is_High_Humidity,9,4.5,0.11111890903104349,past,True,False,no usable signal
+relative_humidity_pct,is_High_Humidity,10,5.0,0.07135704950341201,past,True,False,no usable signal
+relative_humidity_pct,is_High_Humidity,11,5.5,0.03728092052579818,past,True,False,no usable signal
+relative_humidity_pct,is_High_Humidity,12,6.0,-0.006914324447821172,past,False,False,no usable signal
+relative_humidity_pct,is_Optimal,-12,-6.0,-0.0020723069006934095,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Optimal,-11,-5.5,0.00014792322812631021,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Optimal,-10,-5.0,0.006715539501617338,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Optimal,-9,-4.5,-0.007753657420785004,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Optimal,-8,-4.0,-0.023336044204836436,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Optimal,-7,-3.5,-0.02035814968054826,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Optimal,-6,-3.0,-0.015831597606957744,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Optimal,-5,-2.5,-0.016603651167025814,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Optimal,-4,-2.0,-0.018544637624797015,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Optimal,-3,-1.5,-0.01995987230611813,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Optimal,-2,-1.0,-0.02787505554946108,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Optimal,-1,-0.5,-0.026162387471005258,FUTURE - never a feature,False,False,diagnostic only
+relative_humidity_pct,is_Optimal,0,0.0,-0.1287229804400295,same time,True,False,no usable signal
+relative_humidity_pct,is_Optimal,1,0.5,-0.030075646965192136,past,False,False,no usable signal
+relative_humidity_pct,is_Optimal,2,1.0,-0.02501154800003194,past,False,False,no usable signal
+relative_humidity_pct,is_Optimal,3,1.5,-0.024650984768177356,past,False,False,no usable signal
+relative_humidity_pct,is_Optimal,4,2.0,-0.020009205732513614,past,False,False,no usable signal
+relative_humidity_pct,is_Optimal,5,2.5,-0.02424166745973556,past,False,False,no usable signal
+relative_humidity_pct,is_Optimal,6,3.0,-0.026552530406353827,past,False,False,no usable signal
+relative_humidity_pct,is_Optimal,7,3.5,-0.01942107942468728,past,False,False,no usable signal
+relative_humidity_pct,is_Optimal,8,4.0,-0.018297530101204315,past,False,False,no usable signal
+relative_humidity_pct,is_Optimal,9,4.5,-0.01279843700499485,past,False,False,no usable signal
+relative_humidity_pct,is_Optimal,10,5.0,-0.007546902254661872,past,False,False,no usable signal
+relative_humidity_pct,is_Optimal,11,5.5,-0.0012657709061010684,past,False,False,no usable signal
+relative_humidity_pct,is_Optimal,12,6.0,-0.005931818902577715,past,False,False,no usable signal
+soil_moisture_pct,is_Adverse,-12,-6.0,0.003913250815788893,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Adverse,-11,-5.5,0.0018736800528943336,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Adverse,-10,-5.0,-0.0012980158602552737,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Adverse,-9,-4.5,-0.009042293805993348,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Adverse,-8,-4.0,0.0024953993614853834,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Adverse,-7,-3.5,0.006017147809788702,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Adverse,-6,-3.0,-0.005895167227236461,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Adverse,-5,-2.5,0.00013388419683058595,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Adverse,-4,-2.0,-0.00715181703445425,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Adverse,-3,-1.5,-0.014000224445868133,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Adverse,-2,-1.0,-0.0012999785244720053,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Adverse,-1,-0.5,-0.0017620051947218804,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Adverse,0,0.0,0.339670414165978,same time,True,False,no usable signal
+soil_moisture_pct,is_Adverse,1,0.5,-0.005591285841639876,past,False,False,no usable signal
+soil_moisture_pct,is_Adverse,2,1.0,0.005721839373165136,past,False,False,no usable signal
+soil_moisture_pct,is_Adverse,3,1.5,0.00892235038268088,past,False,False,no usable signal
+soil_moisture_pct,is_Adverse,4,2.0,0.008529744616937292,past,False,False,no usable signal
+soil_moisture_pct,is_Adverse,5,2.5,0.004644583791293013,past,False,False,no usable signal
+soil_moisture_pct,is_Adverse,6,3.0,0.010066373312428031,past,False,False,no usable signal
+soil_moisture_pct,is_Adverse,7,3.5,-0.007014349778790531,past,False,False,no usable signal
+soil_moisture_pct,is_Adverse,8,4.0,0.014406084271042736,past,False,False,no usable signal
+soil_moisture_pct,is_Adverse,9,4.5,-0.008581406333799571,past,False,False,no usable signal
+soil_moisture_pct,is_Adverse,10,5.0,0.00433988432272668,past,False,False,no usable signal
+soil_moisture_pct,is_Adverse,11,5.5,0.004340218606441173,past,False,False,no usable signal
+soil_moisture_pct,is_Adverse,12,6.0,-0.0019126616228160448,past,False,False,no usable signal
+soil_moisture_pct,is_Dry_Stress,-12,-6.0,-0.005536666664361393,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Dry_Stress,-11,-5.5,0.007358201108586909,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Dry_Stress,-10,-5.0,-0.00024184193702733893,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Dry_Stress,-9,-4.5,0.0006458673220505565,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Dry_Stress,-8,-4.0,-0.000557233827410697,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Dry_Stress,-7,-3.5,-0.006081940023203984,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Dry_Stress,-6,-3.0,-0.006562726537981945,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Dry_Stress,-5,-2.5,-0.003378534075718992,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Dry_Stress,-4,-2.0,0.005102344041730506,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Dry_Stress,-3,-1.5,1.575809248442586e-05,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Dry_Stress,-2,-1.0,-0.004041335287792412,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Dry_Stress,-1,-0.5,-0.010246675100575288,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Dry_Stress,0,0.0,-0.7250999287348024,same time,True,False,no usable signal
+soil_moisture_pct,is_Dry_Stress,1,0.5,-0.001239981380844047,past,False,False,no usable signal
+soil_moisture_pct,is_Dry_Stress,2,1.0,-0.0022561410815638686,past,False,False,no usable signal
+soil_moisture_pct,is_Dry_Stress,3,1.5,-0.010220556538420036,past,False,False,no usable signal
+soil_moisture_pct,is_Dry_Stress,4,2.0,-0.006552620219096802,past,False,False,no usable signal
+soil_moisture_pct,is_Dry_Stress,5,2.5,-0.019714902776679817,past,False,False,no usable signal
+soil_moisture_pct,is_Dry_Stress,6,3.0,-0.0024964490909280697,past,False,False,no usable signal
+soil_moisture_pct,is_Dry_Stress,7,3.5,-0.004558483092894766,past,False,False,no usable signal
+soil_moisture_pct,is_Dry_Stress,8,4.0,0.0007912806559847017,past,False,False,no usable signal
+soil_moisture_pct,is_Dry_Stress,9,4.5,0.011642926532144918,past,False,False,no usable signal
+soil_moisture_pct,is_Dry_Stress,10,5.0,0.004357050686580357,past,False,False,no usable signal
+soil_moisture_pct,is_Dry_Stress,11,5.5,-0.010612849421797238,past,False,False,no usable signal
+soil_moisture_pct,is_Dry_Stress,12,6.0,0.0071088384464684734,past,False,False,no usable signal
+soil_moisture_pct,is_Heat_Stress,-12,-6.0,-0.0013823072630199692,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Heat_Stress,-11,-5.5,-0.019613639183280976,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Heat_Stress,-10,-5.0,-3.044583971421224e-05,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Heat_Stress,-9,-4.5,-0.018288415658971095,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Heat_Stress,-8,-4.0,-0.009141348332458703,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Heat_Stress,-7,-3.5,-0.01645272101024566,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Heat_Stress,-6,-3.0,-0.0019989518872790173,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Heat_Stress,-5,-2.5,-0.013316549864294699,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Heat_Stress,-4,-2.0,-0.004985581241748176,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Heat_Stress,-3,-1.5,0.00978412466621767,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Heat_Stress,-2,-1.0,-0.006180098041021819,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Heat_Stress,-1,-0.5,0.012761939769266761,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Heat_Stress,0,0.0,0.0875152130023667,same time,True,False,no usable signal
+soil_moisture_pct,is_Heat_Stress,1,0.5,0.011902339334203434,past,False,False,no usable signal
+soil_moisture_pct,is_Heat_Stress,2,1.0,-0.007256626833051618,past,False,False,no usable signal
+soil_moisture_pct,is_Heat_Stress,3,1.5,0.0005497823996802593,past,False,False,no usable signal
+soil_moisture_pct,is_Heat_Stress,4,2.0,-0.0037892345723932928,past,False,False,no usable signal
+soil_moisture_pct,is_Heat_Stress,5,2.5,0.0035383658830011925,past,False,False,no usable signal
+soil_moisture_pct,is_Heat_Stress,6,3.0,-0.0015096364629037938,past,False,False,no usable signal
+soil_moisture_pct,is_Heat_Stress,7,3.5,0.0010772050518507558,past,False,False,no usable signal
+soil_moisture_pct,is_Heat_Stress,8,4.0,-0.002216832264501596,past,False,False,no usable signal
+soil_moisture_pct,is_Heat_Stress,9,4.5,0.003947240337428279,past,False,False,no usable signal
+soil_moisture_pct,is_Heat_Stress,10,5.0,0.0030646521890940162,past,False,False,no usable signal
+soil_moisture_pct,is_Heat_Stress,11,5.5,-0.003992377423349825,past,False,False,no usable signal
+soil_moisture_pct,is_Heat_Stress,12,6.0,-0.0011616608579901374,past,False,False,no usable signal
+soil_moisture_pct,is_High_Humidity,-12,-6.0,-0.0049101468140797105,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_High_Humidity,-11,-5.5,0.018005640114273053,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_High_Humidity,-10,-5.0,7.834717999806237e-05,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_High_Humidity,-9,-4.5,-0.0012502301859400869,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_High_Humidity,-8,-4.0,0.004054446096028259,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_High_Humidity,-7,-3.5,0.0038547850699796934,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_High_Humidity,-6,-3.0,-0.0038711852731099497,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_High_Humidity,-5,-2.5,0.008769107386443452,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_High_Humidity,-4,-2.0,0.008361772508328777,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_High_Humidity,-3,-1.5,-0.001358307121835187,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_High_Humidity,-2,-1.0,-0.005140123645248007,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_High_Humidity,-1,-0.5,0.008939616575955673,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_High_Humidity,0,0.0,0.11437553944735132,same time,True,False,no usable signal
+soil_moisture_pct,is_High_Humidity,1,0.5,-0.010790393366536593,past,False,False,no usable signal
+soil_moisture_pct,is_High_Humidity,2,1.0,-0.007797164604421664,past,False,False,no usable signal
+soil_moisture_pct,is_High_Humidity,3,1.5,0.010882163520688605,past,False,False,no usable signal
+soil_moisture_pct,is_High_Humidity,4,2.0,-0.000760496077812882,past,False,False,no usable signal
+soil_moisture_pct,is_High_Humidity,5,2.5,0.008974255855803902,past,False,False,no usable signal
+soil_moisture_pct,is_High_Humidity,6,3.0,-0.000976612086881524,past,False,False,no usable signal
+soil_moisture_pct,is_High_Humidity,7,3.5,0.011402686843396683,past,False,False,no usable signal
+soil_moisture_pct,is_High_Humidity,8,4.0,0.001270302136374464,past,False,False,no usable signal
+soil_moisture_pct,is_High_Humidity,9,4.5,-0.008195640963723617,past,False,False,no usable signal
+soil_moisture_pct,is_High_Humidity,10,5.0,-0.009577362320399274,past,False,False,no usable signal
+soil_moisture_pct,is_High_Humidity,11,5.5,-0.006749444297269058,past,False,False,no usable signal
+soil_moisture_pct,is_High_Humidity,12,6.0,0.004765967765371772,past,False,False,no usable signal
+soil_moisture_pct,is_Optimal,-12,-6.0,0.004579803957257265,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Optimal,-11,-5.5,-0.009567965594998229,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Optimal,-10,-5.0,0.001271130159348465,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Optimal,-9,-4.5,0.014968841198214277,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Optimal,-8,-4.0,-0.00012832133356747554,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Optimal,-7,-3.5,0.004646425324585983,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Optimal,-6,-3.0,0.013417686795520918,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Optimal,-5,-2.5,0.003455267313953148,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Optimal,-4,-2.0,-0.0007731068987564955,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Optimal,-3,-1.5,0.00860820295491949,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Optimal,-2,-1.0,0.00971215969138093,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Optimal,-1,-0.5,0.0005099174422426958,FUTURE - never a feature,False,False,diagnostic only
+soil_moisture_pct,is_Optimal,0,0.0,0.2409567784020492,same time,True,False,no usable signal
+soil_moisture_pct,is_Optimal,1,0.5,0.006721701063959278,past,False,False,no usable signal
+soil_moisture_pct,is_Optimal,2,1.0,0.004091971998005666,past,False,False,no usable signal
+soil_moisture_pct,is_Optimal,3,1.5,-0.0046832917472488965,past,False,False,no usable signal
+soil_moisture_pct,is_Optimal,4,2.0,0.00034003443636191564,past,False,False,no usable signal
+soil_moisture_pct,is_Optimal,5,2.5,0.0068750339902720154,past,False,False,no usable signal
+soil_moisture_pct,is_Optimal,6,3.0,-0.005222002686938046,past,False,False,no usable signal
+soil_moisture_pct,is_Optimal,7,3.5,0.0033938206780217695,past,False,False,no usable signal
+soil_moisture_pct,is_Optimal,8,4.0,-0.012595624962054963,past,False,False,no usable signal
+soil_moisture_pct,is_Optimal,9,4.5,-1.9047222980507657e-05,past,False,False,no usable signal
+soil_moisture_pct,is_Optimal,10,5.0,-0.0035742475604987473,past,False,False,no usable signal
+soil_moisture_pct,is_Optimal,11,5.5,0.010576011898951694,past,False,False,no usable signal
+soil_moisture_pct,is_Optimal,12,6.0,-0.006528315489351265,past,False,False,no usable signal
+soil_temperature_c,is_Adverse,-12,-6.0,0.008623539816837562,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Adverse,-11,-5.5,0.012912353963404784,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Adverse,-10,-5.0,0.01674845196128659,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Adverse,-9,-4.5,0.0206379302464259,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Adverse,-8,-4.0,0.027053756567782965,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Adverse,-7,-3.5,0.0363712886152561,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Adverse,-6,-3.0,0.0339144835461002,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Adverse,-5,-2.5,0.043593776341386246,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Adverse,-4,-2.0,0.03875021174741817,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Adverse,-3,-1.5,0.04503513385706633,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Adverse,-2,-1.0,0.0435728446476356,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Adverse,-1,-0.5,0.049378188735479944,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Adverse,0,0.0,0.05496585299032048,same time,True,False,no usable signal
+soil_temperature_c,is_Adverse,1,0.5,0.04235222733162992,past,True,False,no usable signal
+soil_temperature_c,is_Adverse,2,1.0,0.03040659894654686,past,False,False,no usable signal
+soil_temperature_c,is_Adverse,3,1.5,0.04128940306316965,past,True,False,no usable signal
+soil_temperature_c,is_Adverse,4,2.0,0.02618279139144601,past,False,False,no usable signal
+soil_temperature_c,is_Adverse,5,2.5,0.03054079130319253,past,False,False,no usable signal
+soil_temperature_c,is_Adverse,6,3.0,0.02305442349220191,past,False,False,no usable signal
+soil_temperature_c,is_Adverse,7,3.5,0.015201479378286944,past,False,False,no usable signal
+soil_temperature_c,is_Adverse,8,4.0,0.01178522841446035,past,False,False,no usable signal
+soil_temperature_c,is_Adverse,9,4.5,0.010482141318374548,past,False,False,no usable signal
+soil_temperature_c,is_Adverse,10,5.0,0.001254583612841275,past,False,False,no usable signal
+soil_temperature_c,is_Adverse,11,5.5,0.0003771859128586457,past,False,False,no usable signal
+soil_temperature_c,is_Adverse,12,6.0,-0.010108098137934705,past,False,False,no usable signal
+soil_temperature_c,is_Dry_Stress,-12,-6.0,-0.005938177558754655,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Dry_Stress,-11,-5.5,-0.007772701079441748,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Dry_Stress,-10,-5.0,-0.00046407354026206676,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Dry_Stress,-9,-4.5,-0.005554848786172143,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Dry_Stress,-8,-4.0,-0.010754333114073544,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Dry_Stress,-7,-3.5,-0.007842199691328143,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Dry_Stress,-6,-3.0,-0.011831614984645768,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Dry_Stress,-5,-2.5,-0.005881954363041919,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Dry_Stress,-4,-2.0,0.0032971030491505174,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Dry_Stress,-3,-1.5,-0.011088311339554697,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Dry_Stress,-2,-1.0,-0.00694241148014781,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Dry_Stress,-1,-0.5,-0.004876949240069644,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Dry_Stress,0,0.0,-0.003462976049598381,same time,False,False,no usable signal
+soil_temperature_c,is_Dry_Stress,1,0.5,0.0023398047651212385,past,False,False,no usable signal
+soil_temperature_c,is_Dry_Stress,2,1.0,0.00858502066398523,past,False,False,no usable signal
+soil_temperature_c,is_Dry_Stress,3,1.5,-0.0034125184158731656,past,False,False,no usable signal
+soil_temperature_c,is_Dry_Stress,4,2.0,-0.0006280355530192565,past,False,False,no usable signal
+soil_temperature_c,is_Dry_Stress,5,2.5,0.0075295244526323605,past,False,False,no usable signal
+soil_temperature_c,is_Dry_Stress,6,3.0,0.013944756118004858,past,False,False,no usable signal
+soil_temperature_c,is_Dry_Stress,7,3.5,0.0019464842425823915,past,False,False,no usable signal
+soil_temperature_c,is_Dry_Stress,8,4.0,0.004128455493652345,past,False,False,no usable signal
+soil_temperature_c,is_Dry_Stress,9,4.5,-0.0004414828472814684,past,False,False,no usable signal
+soil_temperature_c,is_Dry_Stress,10,5.0,0.006972707477944748,past,False,False,no usable signal
+soil_temperature_c,is_Dry_Stress,11,5.5,0.009043468395107482,past,False,False,no usable signal
+soil_temperature_c,is_Dry_Stress,12,6.0,0.005392908928749105,past,False,False,no usable signal
+soil_temperature_c,is_Heat_Stress,-12,-6.0,-0.007510096218454669,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Heat_Stress,-11,-5.5,0.023214728009449424,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Heat_Stress,-10,-5.0,0.05497900902158391,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Heat_Stress,-9,-4.5,0.08899900207015232,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Heat_Stress,-8,-4.0,0.11623851877156405,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Heat_Stress,-7,-3.5,0.136738479972046,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Heat_Stress,-6,-3.0,0.17132024539284674,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Heat_Stress,-5,-2.5,0.18263683292222177,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Heat_Stress,-4,-2.0,0.19740116735175897,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Heat_Stress,-3,-1.5,0.21146497972935047,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Heat_Stress,-2,-1.0,0.22175542017389316,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Heat_Stress,-1,-0.5,0.2333031487146252,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_Heat_Stress,0,0.0,0.334733420965133,same time,True,False,no usable signal
+soil_temperature_c,is_Heat_Stress,1,0.5,0.22506631714620992,past,True,False,no usable signal
+soil_temperature_c,is_Heat_Stress,2,1.0,0.22512463040284122,past,True,True,usable past lag
+soil_temperature_c,is_Heat_Stress,3,1.5,0.21422576007045316,past,True,False,no usable signal
+soil_temperature_c,is_Heat_Stress,4,2.0,0.20518173592984387,past,True,False,no usable signal
+soil_temperature_c,is_Heat_Stress,5,2.5,0.18573101297173847,past,True,False,no usable signal
+soil_temperature_c,is_Heat_Stress,6,3.0,0.15967246247525724,past,True,False,no usable signal
+soil_temperature_c,is_Heat_Stress,7,3.5,0.14604893958787726,past,True,False,no usable signal
+soil_temperature_c,is_Heat_Stress,8,4.0,0.11820094086993707,past,True,False,no usable signal
+soil_temperature_c,is_Heat_Stress,9,4.5,0.10057608604287478,past,True,False,no usable signal
+soil_temperature_c,is_Heat_Stress,10,5.0,0.0631021320598985,past,True,False,no usable signal
+soil_temperature_c,is_Heat_Stress,11,5.5,0.033053845042819295,past,False,False,no usable signal
+soil_temperature_c,is_Heat_Stress,12,6.0,0.006426284937711051,past,False,False,no usable signal
+soil_temperature_c,is_High_Humidity,-12,-6.0,0.00566886057132199,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_High_Humidity,-11,-5.5,-0.035862379227974465,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_High_Humidity,-10,-5.0,-0.07232689949854182,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_High_Humidity,-9,-4.5,-0.11259163083618437,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_High_Humidity,-8,-4.0,-0.1407720353695525,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_High_Humidity,-7,-3.5,-0.17531791485212134,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_High_Humidity,-6,-3.0,-0.19907387406264,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_High_Humidity,-5,-2.5,-0.23710846530806404,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_High_Humidity,-4,-2.0,-0.2554464406883217,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_High_Humidity,-3,-1.5,-0.2685838279729093,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_High_Humidity,-2,-1.0,-0.2794300725160628,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_High_Humidity,-1,-0.5,-0.28889968905023883,FUTURE - never a feature,True,False,diagnostic only
+soil_temperature_c,is_High_Humidity,0,0.0,-0.29385186984716116,same time,True,False,no usable signal
+soil_temperature_c,is_High_Humidity,1,0.5,-0.3011959292907207,past,True,True,usable past lag
+soil_temperature_c,is_High_Humidity,2,1.0,-0.28884128584645435,past,True,False,no usable signal
+soil_temperature_c,is_High_Humidity,3,1.5,-0.27350477449379657,past,True,False,no usable signal
+soil_temperature_c,is_High_Humidity,4,2.0,-0.26332290773259354,past,True,False,no usable signal
+soil_temperature_c,is_High_Humidity,5,2.5,-0.23121552381791324,past,True,False,no usable signal
+soil_temperature_c,is_High_Humidity,6,3.0,-0.22205052270623796,past,True,False,no usable signal
+soil_temperature_c,is_High_Humidity,7,3.5,-0.18255503376977006,past,True,False,no usable signal
+soil_temperature_c,is_High_Humidity,8,4.0,-0.14972628637961632,past,True,False,no usable signal
+soil_temperature_c,is_High_Humidity,9,4.5,-0.11704181812766688,past,True,False,no usable signal
+soil_temperature_c,is_High_Humidity,10,5.0,-0.08037604445041852,past,True,False,no usable signal
+soil_temperature_c,is_High_Humidity,11,5.5,-0.03734130680669369,past,True,False,no usable signal
+soil_temperature_c,is_High_Humidity,12,6.0,0.0030963403609194956,past,False,False,no usable signal
+soil_temperature_c,is_Optimal,-12,-6.0,-0.002170173185408925,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Optimal,-11,-5.5,0.005427542148043729,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Optimal,-10,-5.0,0.0024918799999353166,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Optimal,-9,-4.5,0.011244528403944309,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Optimal,-8,-4.0,0.014300226659193092,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Optimal,-7,-3.5,0.014024906424752109,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Optimal,-6,-3.0,0.018286245681377933,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Optimal,-5,-2.5,0.020537303221167622,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Optimal,-4,-2.0,0.020599151721525568,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Optimal,-3,-1.5,0.028970771157863312,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Optimal,-2,-1.0,0.0282704336691599,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Optimal,-1,-0.5,0.022012567166386332,FUTURE - never a feature,False,False,diagnostic only
+soil_temperature_c,is_Optimal,0,0.0,-0.02151157923455622,same time,False,False,no usable signal
+soil_temperature_c,is_Optimal,1,0.5,0.03138570422013565,past,False,False,no usable signal
+soil_temperature_c,is_Optimal,2,1.0,0.02957355413341227,past,False,False,no usable signal
+soil_temperature_c,is_Optimal,3,1.5,0.026966407412672484,past,False,False,no usable signal
+soil_temperature_c,is_Optimal,4,2.0,0.035531123950234215,past,False,False,no usable signal
+soil_temperature_c,is_Optimal,5,2.5,0.01570760526191807,past,False,False,no usable signal
+soil_temperature_c,is_Optimal,6,3.0,0.02202616950561299,past,False,False,no usable signal
+soil_temperature_c,is_Optimal,7,3.5,0.023570678986773837,past,False,False,no usable signal
+soil_temperature_c,is_Optimal,8,4.0,0.01832269441665339,past,False,False,no usable signal
+soil_temperature_c,is_Optimal,9,4.5,0.013157818887731609,past,False,False,no usable signal
+soil_temperature_c,is_Optimal,10,5.0,0.01016744561292533,past,False,False,no usable signal
+soil_temperature_c,is_Optimal,11,5.5,-0.001562279148405659,past,False,False,no usable signal
+soil_temperature_c,is_Optimal,12,6.0,-0.00028853615399777204,past,False,False,no usable signal
+solar_radiation_w_m2,is_Adverse,-12,-6.0,-0.07897807325450217,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Adverse,-11,-5.5,-0.06576646266113091,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Adverse,-10,-5.0,-0.049645472523121174,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Adverse,-9,-4.5,-0.030669390978259197,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Adverse,-8,-4.0,-0.009835649497358647,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Adverse,-7,-3.5,0.012077016540681992,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Adverse,-6,-3.0,0.0377816955112075,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Adverse,-5,-2.5,0.06927159320820117,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Adverse,-4,-2.0,0.09009906693626965,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Adverse,-3,-1.5,0.10925284621040483,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Adverse,-2,-1.0,0.12719341650838556,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Adverse,-1,-0.5,0.13534191719348598,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Adverse,0,0.0,0.1323779448232772,same time,True,False,no usable signal
+solar_radiation_w_m2,is_Adverse,1,0.5,0.12843845583898672,past,True,True,usable past lag
+solar_radiation_w_m2,is_Adverse,2,1.0,0.11275192981066878,past,True,False,no usable signal
+solar_radiation_w_m2,is_Adverse,3,1.5,0.09308997272723703,past,True,False,no usable signal
+solar_radiation_w_m2,is_Adverse,4,2.0,0.0737166790221412,past,True,False,no usable signal
+solar_radiation_w_m2,is_Adverse,5,2.5,0.044769043676260264,past,True,False,no usable signal
+solar_radiation_w_m2,is_Adverse,6,3.0,0.010002405386437008,past,False,False,no usable signal
+solar_radiation_w_m2,is_Adverse,7,3.5,-0.008702040897638093,past,False,False,no usable signal
+solar_radiation_w_m2,is_Adverse,8,4.0,-0.034667923487834804,past,False,False,no usable signal
+solar_radiation_w_m2,is_Adverse,9,4.5,-0.056571266525168376,past,True,False,no usable signal
+solar_radiation_w_m2,is_Adverse,10,5.0,-0.07619123218781815,past,True,False,no usable signal
+solar_radiation_w_m2,is_Adverse,11,5.5,-0.08465456436000796,past,True,False,no usable signal
+solar_radiation_w_m2,is_Adverse,12,6.0,-0.0935783125514052,past,True,False,no usable signal
+solar_radiation_w_m2,is_Dry_Stress,-12,-6.0,-0.01540175386964922,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Dry_Stress,-11,-5.5,-0.016336776638487475,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Dry_Stress,-10,-5.0,-0.012971986870538672,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Dry_Stress,-9,-4.5,-0.016072914341150043,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Dry_Stress,-8,-4.0,-0.011046508664505253,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Dry_Stress,-7,-3.5,-0.007057926375583374,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Dry_Stress,-6,-3.0,-0.004725796986903047,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Dry_Stress,-5,-2.5,-0.0030931768852284092,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Dry_Stress,-4,-2.0,-6.47457159489951e-05,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Dry_Stress,-3,-1.5,0.0010843402741071784,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Dry_Stress,-2,-1.0,0.006984390780822363,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Dry_Stress,-1,-0.5,0.004525706238515452,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Dry_Stress,0,0.0,0.010316585148791734,same time,False,False,no usable signal
+solar_radiation_w_m2,is_Dry_Stress,1,0.5,0.006879377992590092,past,False,False,no usable signal
+solar_radiation_w_m2,is_Dry_Stress,2,1.0,0.008440837437558725,past,False,False,no usable signal
+solar_radiation_w_m2,is_Dry_Stress,3,1.5,0.009070649472758253,past,False,False,no usable signal
+solar_radiation_w_m2,is_Dry_Stress,4,2.0,0.0055961156696031815,past,False,False,no usable signal
+solar_radiation_w_m2,is_Dry_Stress,5,2.5,0.009976804422266203,past,False,False,no usable signal
+solar_radiation_w_m2,is_Dry_Stress,6,3.0,0.0023702349948976037,past,False,False,no usable signal
+solar_radiation_w_m2,is_Dry_Stress,7,3.5,0.006374611950904983,past,False,False,no usable signal
+solar_radiation_w_m2,is_Dry_Stress,8,4.0,-0.0042366577554670895,past,False,False,no usable signal
+solar_radiation_w_m2,is_Dry_Stress,9,4.5,0.0009907342030585572,past,False,False,no usable signal
+solar_radiation_w_m2,is_Dry_Stress,10,5.0,-0.0033280319640464516,past,False,False,no usable signal
+solar_radiation_w_m2,is_Dry_Stress,11,5.5,-0.0020278865090542397,past,False,False,no usable signal
+solar_radiation_w_m2,is_Dry_Stress,12,6.0,-0.003161383420187202,past,False,False,no usable signal
+solar_radiation_w_m2,is_Heat_Stress,-12,-6.0,-0.08287687420796895,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Heat_Stress,-11,-5.5,-0.046564685586835616,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Heat_Stress,-10,-5.0,-0.011636441689557258,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Heat_Stress,-9,-4.5,0.03199211957438319,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Heat_Stress,-8,-4.0,0.07083253982357794,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Heat_Stress,-7,-3.5,0.11969914491269493,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Heat_Stress,-6,-3.0,0.16586792077636942,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Heat_Stress,-5,-2.5,0.20147225300634666,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Heat_Stress,-4,-2.0,0.23232388122117476,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Heat_Stress,-3,-1.5,0.2642558989522063,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Heat_Stress,-2,-1.0,0.2838258535938235,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Heat_Stress,-1,-0.5,0.29227739098839284,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Heat_Stress,0,0.0,0.30224305936280393,same time,True,False,no usable signal
+solar_radiation_w_m2,is_Heat_Stress,1,0.5,0.2937807124659204,past,True,True,usable past lag
+solar_radiation_w_m2,is_Heat_Stress,2,1.0,0.2872447777715541,past,True,False,no usable signal
+solar_radiation_w_m2,is_Heat_Stress,3,1.5,0.25677730921392006,past,True,False,no usable signal
+solar_radiation_w_m2,is_Heat_Stress,4,2.0,0.24159123911940594,past,True,False,no usable signal
+solar_radiation_w_m2,is_Heat_Stress,5,2.5,0.20390106275437817,past,True,False,no usable signal
+solar_radiation_w_m2,is_Heat_Stress,6,3.0,0.17539319205387005,past,True,False,no usable signal
+solar_radiation_w_m2,is_Heat_Stress,7,3.5,0.1290484378234797,past,True,False,no usable signal
+solar_radiation_w_m2,is_Heat_Stress,8,4.0,0.08816904148126051,past,True,False,no usable signal
+solar_radiation_w_m2,is_Heat_Stress,9,4.5,0.04072360320297313,past,True,False,no usable signal
+solar_radiation_w_m2,is_Heat_Stress,10,5.0,-0.002069525327626563,past,False,False,no usable signal
+solar_radiation_w_m2,is_Heat_Stress,11,5.5,-0.03647348119024351,past,False,False,no usable signal
+solar_radiation_w_m2,is_Heat_Stress,12,6.0,-0.07767775011243269,past,True,False,no usable signal
+solar_radiation_w_m2,is_High_Humidity,-12,-6.0,-0.07137064491583962,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_High_Humidity,-11,-5.5,-0.11021311925052207,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_High_Humidity,-10,-5.0,-0.14378111730690774,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_High_Humidity,-9,-4.5,-0.1640393063830728,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_High_Humidity,-8,-4.0,-0.18723129756294318,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_High_Humidity,-7,-3.5,-0.19900134698902844,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_High_Humidity,-6,-3.0,-0.2108865231412463,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_High_Humidity,-5,-2.5,-0.21534531133843876,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_High_Humidity,-4,-2.0,-0.22036421401677586,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_High_Humidity,-3,-1.5,-0.22207900502398537,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_High_Humidity,-2,-1.0,-0.22269453702336922,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_High_Humidity,-1,-0.5,-0.22324123561315332,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_High_Humidity,0,0.0,-0.22321601429058027,same time,True,False,no usable signal
+solar_radiation_w_m2,is_High_Humidity,1,0.5,-0.2224720277377273,past,True,True,usable past lag
+solar_radiation_w_m2,is_High_Humidity,2,1.0,-0.22224717863084606,past,True,False,no usable signal
+solar_radiation_w_m2,is_High_Humidity,3,1.5,-0.22124887173385935,past,True,False,no usable signal
+solar_radiation_w_m2,is_High_Humidity,4,2.0,-0.22045905493604923,past,True,False,no usable signal
+solar_radiation_w_m2,is_High_Humidity,5,2.5,-0.21581058116032897,past,True,False,no usable signal
+solar_radiation_w_m2,is_High_Humidity,6,3.0,-0.21101045112310887,past,True,False,no usable signal
+solar_radiation_w_m2,is_High_Humidity,7,3.5,-0.2004379080359581,past,True,False,no usable signal
+solar_radiation_w_m2,is_High_Humidity,8,4.0,-0.18568275391669845,past,True,False,no usable signal
+solar_radiation_w_m2,is_High_Humidity,9,4.5,-0.1627338921925467,past,True,False,no usable signal
+solar_radiation_w_m2,is_High_Humidity,10,5.0,-0.138285518960011,past,True,False,no usable signal
+solar_radiation_w_m2,is_High_Humidity,11,5.5,-0.10894974805689762,past,True,False,no usable signal
+solar_radiation_w_m2,is_High_Humidity,12,6.0,-0.07310870899031947,past,True,False,no usable signal
+solar_radiation_w_m2,is_Optimal,-12,-6.0,0.15007499214322934,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Optimal,-11,-5.5,0.14575725704424852,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Optimal,-10,-5.0,0.13307621351795706,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Optimal,-9,-4.5,0.11309751295601951,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Optimal,-8,-4.0,0.08802692693201147,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Optimal,-7,-3.5,0.0530141159892308,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Optimal,-6,-3.0,0.017308348724760593,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Optimal,-5,-2.5,-0.022379284773260785,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,is_Optimal,-4,-2.0,-0.05204462742891208,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Optimal,-3,-1.5,-0.0809116088849779,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Optimal,-2,-1.0,-0.10850761325852783,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Optimal,-1,-0.5,-0.11632098907187323,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,is_Optimal,0,0.0,-0.1227498609289305,same time,True,False,no usable signal
+solar_radiation_w_m2,is_Optimal,1,0.5,-0.1135866061951928,past,True,False,no usable signal
+solar_radiation_w_m2,is_Optimal,2,1.0,-0.09925143697951037,past,True,False,no usable signal
+solar_radiation_w_m2,is_Optimal,3,1.5,-0.07167487748675191,past,True,False,no usable signal
+solar_radiation_w_m2,is_Optimal,4,2.0,-0.04678181214050189,past,True,False,no usable signal
+solar_radiation_w_m2,is_Optimal,5,2.5,-0.013669491366035371,past,False,False,no usable signal
+solar_radiation_w_m2,is_Optimal,6,3.0,0.030902973554609425,past,False,False,no usable signal
+solar_radiation_w_m2,is_Optimal,7,3.5,0.05603915079938166,past,True,False,no usable signal
+solar_radiation_w_m2,is_Optimal,8,4.0,0.09540560008780961,past,True,False,no usable signal
+solar_radiation_w_m2,is_Optimal,9,4.5,0.11612835509787084,past,True,False,no usable signal
+solar_radiation_w_m2,is_Optimal,10,5.0,0.14048441364383432,past,True,False,no usable signal
+solar_radiation_w_m2,is_Optimal,11,5.5,0.1447302291078673,past,True,False,no usable signal
+solar_radiation_w_m2,is_Optimal,12,6.0,0.15072994672471718,past,True,True,usable past lag
+rainfall_mm,is_Adverse,-12,-6.0,0.0031668768543564804,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Adverse,-11,-5.5,0.0033044474096554114,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Adverse,-10,-5.0,0.006997928438394535,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Adverse,-9,-4.5,0.015472261833863955,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Adverse,-8,-4.0,-0.007693198101448882,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Adverse,-7,-3.5,0.003718317681264281,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Adverse,-6,-3.0,-0.0182626098544766,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Adverse,-5,-2.5,0.002477061933229963,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Adverse,-4,-2.0,-0.004949463836114119,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Adverse,-3,-1.5,0.004397893233581918,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Adverse,-2,-1.0,-0.0062261145523790015,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Adverse,-1,-0.5,0.002208216074956463,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Adverse,0,0.0,0.04637531036742826,same time,True,False,no usable signal
+rainfall_mm,is_Adverse,1,0.5,-0.0002881906614287146,past,False,False,no usable signal
+rainfall_mm,is_Adverse,2,1.0,-0.0055349420634008845,past,False,False,no usable signal
+rainfall_mm,is_Adverse,3,1.5,0.022033933953588474,past,False,False,no usable signal
+rainfall_mm,is_Adverse,4,2.0,-0.0012117585839572685,past,False,False,no usable signal
+rainfall_mm,is_Adverse,5,2.5,0.014353387919994449,past,False,False,no usable signal
+rainfall_mm,is_Adverse,6,3.0,0.026049208420230757,past,False,False,no usable signal
+rainfall_mm,is_Adverse,7,3.5,0.00602309559661847,past,False,False,no usable signal
+rainfall_mm,is_Adverse,8,4.0,0.0017475447848442262,past,False,False,no usable signal
+rainfall_mm,is_Adverse,9,4.5,0.00246644213981944,past,False,False,no usable signal
+rainfall_mm,is_Adverse,10,5.0,0.011793477811894123,past,False,False,no usable signal
+rainfall_mm,is_Adverse,11,5.5,0.01241757101783943,past,False,False,no usable signal
+rainfall_mm,is_Adverse,12,6.0,-0.0025256339155419892,past,False,False,no usable signal
+rainfall_mm,is_Dry_Stress,-12,-6.0,0.004425033754437959,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Dry_Stress,-11,-5.5,0.0032034514327379457,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Dry_Stress,-10,-5.0,-0.006876855146063122,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Dry_Stress,-9,-4.5,-0.004881998562500297,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Dry_Stress,-8,-4.0,0.0011255681279092617,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Dry_Stress,-7,-3.5,-0.003397263515250101,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Dry_Stress,-6,-3.0,-0.007492841046141793,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Dry_Stress,-5,-2.5,-0.005407231069515924,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Dry_Stress,-4,-2.0,0.0009135145616774514,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Dry_Stress,-3,-1.5,-0.0024675782385626425,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Dry_Stress,-2,-1.0,0.0009969158885441154,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Dry_Stress,-1,-0.5,-0.004894255946637502,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Dry_Stress,0,0.0,-0.09353578477214228,same time,True,False,no usable signal
+rainfall_mm,is_Dry_Stress,1,0.5,0.00023315858160782553,past,False,False,no usable signal
+rainfall_mm,is_Dry_Stress,2,1.0,0.001354105846944663,past,False,False,no usable signal
+rainfall_mm,is_Dry_Stress,3,1.5,0.008106874159906678,past,False,False,no usable signal
+rainfall_mm,is_Dry_Stress,4,2.0,-0.0057240415954086556,past,False,False,no usable signal
+rainfall_mm,is_Dry_Stress,5,2.5,-0.021562412781475134,past,False,False,no usable signal
+rainfall_mm,is_Dry_Stress,6,3.0,-0.015197240720349975,past,False,False,no usable signal
+rainfall_mm,is_Dry_Stress,7,3.5,-0.0034260917930188975,past,False,False,no usable signal
+rainfall_mm,is_Dry_Stress,8,4.0,-0.0030151876529667253,past,False,False,no usable signal
+rainfall_mm,is_Dry_Stress,9,4.5,-0.0022317939309574784,past,False,False,no usable signal
+rainfall_mm,is_Dry_Stress,10,5.0,0.0057462223810251425,past,False,False,no usable signal
+rainfall_mm,is_Dry_Stress,11,5.5,0.007762440333819538,past,False,False,no usable signal
+rainfall_mm,is_Dry_Stress,12,6.0,0.005187995887167531,past,False,False,no usable signal
+rainfall_mm,is_Heat_Stress,-12,-6.0,0.00600500368830365,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Heat_Stress,-11,-5.5,-0.000619917621163212,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Heat_Stress,-10,-5.0,0.0014840390253916876,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Heat_Stress,-9,-4.5,-0.0040584228366847995,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Heat_Stress,-8,-4.0,0.014274742100120742,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Heat_Stress,-7,-3.5,-0.0006056960782525913,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Heat_Stress,-6,-3.0,0.006781819813259118,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Heat_Stress,-5,-2.5,0.007537794350178265,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Heat_Stress,-4,-2.0,0.003512839556623267,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Heat_Stress,-3,-1.5,-0.003034686896570419,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Heat_Stress,-2,-1.0,-0.011487125947512984,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Heat_Stress,-1,-0.5,0.012453530491212917,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Heat_Stress,0,0.0,0.024101630141483435,same time,False,False,no usable signal
+rainfall_mm,is_Heat_Stress,1,0.5,-0.006918294054529214,past,False,False,no usable signal
+rainfall_mm,is_Heat_Stress,2,1.0,-0.013487735082983243,past,False,False,no usable signal
+rainfall_mm,is_Heat_Stress,3,1.5,-0.008085431676167206,past,False,False,no usable signal
+rainfall_mm,is_Heat_Stress,4,2.0,8.023260676376076e-05,past,False,False,no usable signal
+rainfall_mm,is_Heat_Stress,5,2.5,-0.015460865577418778,past,False,False,no usable signal
+rainfall_mm,is_Heat_Stress,6,3.0,0.004328956943487336,past,False,False,no usable signal
+rainfall_mm,is_Heat_Stress,7,3.5,-0.004328841735807951,past,False,False,no usable signal
+rainfall_mm,is_Heat_Stress,8,4.0,0.005938137300649773,past,False,False,no usable signal
+rainfall_mm,is_Heat_Stress,9,4.5,0.014272886629661453,past,False,False,no usable signal
+rainfall_mm,is_Heat_Stress,10,5.0,7.291450647294583e-05,past,False,False,no usable signal
+rainfall_mm,is_Heat_Stress,11,5.5,-0.004204354544354305,past,False,False,no usable signal
+rainfall_mm,is_Heat_Stress,12,6.0,-0.007459134546384561,past,False,False,no usable signal
+rainfall_mm,is_High_Humidity,-12,-6.0,-0.0056247020185151335,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_High_Humidity,-11,-5.5,0.008921264743655743,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_High_Humidity,-10,-5.0,0.003144461788931215,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_High_Humidity,-9,-4.5,-0.006986664710319337,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_High_Humidity,-8,-4.0,0.009805955768261439,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_High_Humidity,-7,-3.5,-0.0021836768520325785,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_High_Humidity,-6,-3.0,0.015553207365851354,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_High_Humidity,-5,-2.5,0.0051298159523745545,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_High_Humidity,-4,-2.0,-0.0019271616189958328,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_High_Humidity,-3,-1.5,0.01073703677435066,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_High_Humidity,-2,-1.0,0.0025541006110306394,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_High_Humidity,-1,-0.5,-0.0023410651009717204,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_High_Humidity,0,0.0,0.009427183503429243,same time,False,False,no usable signal
+rainfall_mm,is_High_Humidity,1,0.5,-0.002497743062351204,past,False,False,no usable signal
+rainfall_mm,is_High_Humidity,2,1.0,0.017084325915115352,past,False,False,no usable signal
+rainfall_mm,is_High_Humidity,3,1.5,-0.007819417126553138,past,False,False,no usable signal
+rainfall_mm,is_High_Humidity,4,2.0,-0.0035771847224121164,past,False,False,no usable signal
+rainfall_mm,is_High_Humidity,5,2.5,-0.012875635147480904,past,False,False,no usable signal
+rainfall_mm,is_High_Humidity,6,3.0,-0.009313863152928252,past,False,False,no usable signal
+rainfall_mm,is_High_Humidity,7,3.5,0.014374440667533697,past,False,False,no usable signal
+rainfall_mm,is_High_Humidity,8,4.0,0.014288615924112794,past,False,False,no usable signal
+rainfall_mm,is_High_Humidity,9,4.5,-0.009647313124977379,past,False,False,no usable signal
+rainfall_mm,is_High_Humidity,10,5.0,-0.013128467563708675,past,False,False,no usable signal
+rainfall_mm,is_High_Humidity,11,5.5,-0.00919547851232673,past,False,False,no usable signal
+rainfall_mm,is_High_Humidity,12,6.0,-0.005100354307316857,past,False,False,no usable signal
+rainfall_mm,is_Optimal,-12,-6.0,-0.005886489541323725,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Optimal,-11,-5.5,-0.009970425555047898,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Optimal,-10,-5.0,-0.0022366130899443286,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Optimal,-9,-4.5,-0.00356059813758503,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Optimal,-8,-4.0,-0.005299606918132109,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Optimal,-7,-3.5,0.0011699457469223876,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Optimal,-6,-3.0,0.01093721570058519,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Optimal,-5,-2.5,-0.0031345375297842726,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Optimal,-4,-2.0,0.003004434930035519,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Optimal,-3,-1.5,-0.006029437596610618,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Optimal,-2,-1.0,0.007598223554764724,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Optimal,-1,-0.5,-0.001368713896557987,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,is_Optimal,0,0.0,0.026649984481645045,same time,False,False,no usable signal
+rainfall_mm,is_Optimal,1,0.5,0.004097907735250939,past,False,False,no usable signal
+rainfall_mm,is_Optimal,2,1.0,-0.00013188269017772166,past,False,False,no usable signal
+rainfall_mm,is_Optimal,3,1.5,-0.01818446907628989,past,False,False,no usable signal
+rainfall_mm,is_Optimal,4,2.0,0.0077760433175203545,past,False,False,no usable signal
+rainfall_mm,is_Optimal,5,2.5,0.019302826064134523,past,False,False,no usable signal
+rainfall_mm,is_Optimal,6,3.0,-0.005719944199582013,past,False,False,no usable signal
+rainfall_mm,is_Optimal,7,3.5,-0.007971783100996168,past,False,False,no usable signal
+rainfall_mm,is_Optimal,8,4.0,-0.008747108796127985,past,False,False,no usable signal
+rainfall_mm,is_Optimal,9,4.5,-0.0007545997034523217,past,False,False,no usable signal
+rainfall_mm,is_Optimal,10,5.0,-0.007989195263557259,past,False,False,no usable signal
+rainfall_mm,is_Optimal,11,5.5,-0.010613175971851808,past,False,False,no usable signal
+rainfall_mm,is_Optimal,12,6.0,0.003316743280027622,past,False,False,no usable signal
+air_temperature_c,soil_temperature_c,-12,-6.0,0.0021051232453289286,FUTURE - never a feature,False,False,diagnostic only
+air_temperature_c,soil_temperature_c,-11,-5.5,0.107794939213895,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,soil_temperature_c,-10,-5.0,0.21290902373160742,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,soil_temperature_c,-9,-4.5,0.31019698743114615,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,soil_temperature_c,-8,-4.0,0.4100754069570594,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,soil_temperature_c,-7,-3.5,0.4950598850249893,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,soil_temperature_c,-6,-3.0,0.579819062489922,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,soil_temperature_c,-5,-2.5,0.649592692363161,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,soil_temperature_c,-4,-2.0,0.7103621777433621,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,soil_temperature_c,-3,-1.5,0.7500236347133804,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,soil_temperature_c,-2,-1.0,0.7928821547959727,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,soil_temperature_c,-1,-0.5,0.809345060788542,FUTURE - never a feature,True,False,diagnostic only
+air_temperature_c,soil_temperature_c,0,0.0,0.9609598430080853,same time,True,False,no usable signal
+air_temperature_c,soil_temperature_c,1,0.5,0.8085279357721867,past,True,True,usable past lag
+air_temperature_c,soil_temperature_c,2,1.0,0.791947443230009,past,True,False,no usable signal
+air_temperature_c,soil_temperature_c,3,1.5,0.7470512401348016,past,True,False,no usable signal
+air_temperature_c,soil_temperature_c,4,2.0,0.7088351911037523,past,True,False,no usable signal
+air_temperature_c,soil_temperature_c,5,2.5,0.6466266066729291,past,True,False,no usable signal
+air_temperature_c,soil_temperature_c,6,3.0,0.5770566973124317,past,True,False,no usable signal
+air_temperature_c,soil_temperature_c,7,3.5,0.49562738482175095,past,True,False,no usable signal
+air_temperature_c,soil_temperature_c,8,4.0,0.4093299068642441,past,True,False,no usable signal
+air_temperature_c,soil_temperature_c,9,4.5,0.305719663129683,past,True,False,no usable signal
+air_temperature_c,soil_temperature_c,10,5.0,0.20947690316781742,past,True,False,no usable signal
+air_temperature_c,soil_temperature_c,11,5.5,0.10409386654304494,past,True,False,no usable signal
+air_temperature_c,soil_temperature_c,12,6.0,-0.0032034392758804034,past,False,False,no usable signal
+solar_radiation_w_m2,air_temperature_c,-12,-6.0,0.005659776300928129,FUTURE - never a feature,False,False,diagnostic only
+solar_radiation_w_m2,air_temperature_c,-11,-5.5,0.11037730625069908,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,air_temperature_c,-10,-5.0,0.21789963990627026,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,air_temperature_c,-9,-4.5,0.3142766995128411,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,air_temperature_c,-8,-4.0,0.4112073653512466,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,air_temperature_c,-7,-3.5,0.49653174828127644,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,air_temperature_c,-6,-3.0,0.5800562990540192,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,air_temperature_c,-5,-2.5,0.6444578462985936,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,air_temperature_c,-4,-2.0,0.7092671662790783,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,air_temperature_c,-3,-1.5,0.7503445975659854,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,air_temperature_c,-2,-1.0,0.789922136010628,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,air_temperature_c,-1,-0.5,0.8052857724558274,FUTURE - never a feature,True,False,diagnostic only
+solar_radiation_w_m2,air_temperature_c,0,0.0,0.8183381388597348,same time,True,False,no usable signal
+solar_radiation_w_m2,air_temperature_c,1,0.5,0.8057240375136696,past,True,True,usable past lag
+solar_radiation_w_m2,air_temperature_c,2,1.0,0.7905686947875297,past,True,False,no usable signal
+solar_radiation_w_m2,air_temperature_c,3,1.5,0.7491836065339608,past,True,False,no usable signal
+solar_radiation_w_m2,air_temperature_c,4,2.0,0.7102543934606178,past,True,False,no usable signal
+solar_radiation_w_m2,air_temperature_c,5,2.5,0.6442592136538354,past,True,False,no usable signal
+solar_radiation_w_m2,air_temperature_c,6,3.0,0.5790191733776939,past,True,False,no usable signal
+solar_radiation_w_m2,air_temperature_c,7,3.5,0.49632217006868345,past,True,False,no usable signal
+solar_radiation_w_m2,air_temperature_c,8,4.0,0.4109301345437357,past,True,False,no usable signal
+solar_radiation_w_m2,air_temperature_c,9,4.5,0.3121965946181804,past,True,False,no usable signal
+solar_radiation_w_m2,air_temperature_c,10,5.0,0.2124904680333551,past,True,False,no usable signal
+solar_radiation_w_m2,air_temperature_c,11,5.5,0.10872606555143136,past,True,False,no usable signal
+solar_radiation_w_m2,air_temperature_c,12,6.0,-0.0005739510200337289,past,False,False,no usable signal
+rainfall_mm,soil_moisture_pct,-12,-6.0,-0.009125679613865416,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,soil_moisture_pct,-11,-5.5,-0.003972238695337404,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,soil_moisture_pct,-10,-5.0,0.011600296680227563,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,soil_moisture_pct,-9,-4.5,-0.0040495198289195004,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,soil_moisture_pct,-8,-4.0,-0.0015918393266747567,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,soil_moisture_pct,-7,-3.5,0.0028401100618849016,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,soil_moisture_pct,-6,-3.0,-0.0015514452554151186,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,soil_moisture_pct,-5,-2.5,0.005205848523721935,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,soil_moisture_pct,-4,-2.0,0.0029007497324228175,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,soil_moisture_pct,-3,-1.5,-0.011522476818184316,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,soil_moisture_pct,-2,-1.0,-0.010618658086361329,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,soil_moisture_pct,-1,-0.5,0.009618662105351769,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,soil_moisture_pct,0,0.0,0.16552808139986588,same time,True,False,no usable signal
+rainfall_mm,soil_moisture_pct,1,0.5,-0.0011905343708816971,past,False,False,no usable signal
+rainfall_mm,soil_moisture_pct,2,1.0,-0.006867701605625691,past,False,False,no usable signal
+rainfall_mm,soil_moisture_pct,3,1.5,-0.004759403079470074,past,False,False,no usable signal
+rainfall_mm,soil_moisture_pct,4,2.0,0.0054766654780561835,past,False,False,no usable signal
+rainfall_mm,soil_moisture_pct,5,2.5,0.014987366989982655,past,False,False,no usable signal
+rainfall_mm,soil_moisture_pct,6,3.0,0.011704038279344187,past,False,False,no usable signal
+rainfall_mm,soil_moisture_pct,7,3.5,0.010636205253720029,past,False,False,no usable signal
+rainfall_mm,soil_moisture_pct,8,4.0,-0.0041483893508830975,past,False,False,no usable signal
+rainfall_mm,soil_moisture_pct,9,4.5,-0.0013082626309687828,past,False,False,no usable signal
+rainfall_mm,soil_moisture_pct,10,5.0,-0.003763211677077898,past,False,False,no usable signal
+rainfall_mm,soil_moisture_pct,11,5.5,-0.014051040099547007,past,False,False,no usable signal
+rainfall_mm,soil_moisture_pct,12,6.0,-0.011178898895805154,past,False,False,no usable signal
+rainfall_mm,leaf_wetness_pct,-12,-6.0,-0.0029761322987551134,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,leaf_wetness_pct,-11,-5.5,-0.008759205315616346,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,leaf_wetness_pct,-10,-5.0,7.624694773311923e-05,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,leaf_wetness_pct,-9,-4.5,-0.021384463104706927,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,leaf_wetness_pct,-8,-4.0,0.009352366219115551,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,leaf_wetness_pct,-7,-3.5,-0.0018426066857496176,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,leaf_wetness_pct,-6,-3.0,0.0012205530762627898,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,leaf_wetness_pct,-5,-2.5,-0.0031993163367558777,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,leaf_wetness_pct,-4,-2.0,0.01676257212635795,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,leaf_wetness_pct,-3,-1.5,0.004587754115856392,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,leaf_wetness_pct,-2,-1.0,-0.006063308948210634,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,leaf_wetness_pct,-1,-0.5,0.004618469177994984,FUTURE - never a feature,False,False,diagnostic only
+rainfall_mm,leaf_wetness_pct,0,0.0,0.36458786938734195,same time,True,False,no usable signal
+rainfall_mm,leaf_wetness_pct,1,0.5,0.01268593171097377,past,False,False,no usable signal
+rainfall_mm,leaf_wetness_pct,2,1.0,-0.007773731116583439,past,False,False,no usable signal
+rainfall_mm,leaf_wetness_pct,3,1.5,0.012016173942303983,past,False,False,no usable signal
+rainfall_mm,leaf_wetness_pct,4,2.0,0.01495043329749639,past,False,False,no usable signal
+rainfall_mm,leaf_wetness_pct,5,2.5,0.0036884233070508454,past,False,False,no usable signal
+rainfall_mm,leaf_wetness_pct,6,3.0,-0.0020511481326376587,past,False,False,no usable signal
+rainfall_mm,leaf_wetness_pct,7,3.5,0.007233242333971455,past,False,False,no usable signal
+rainfall_mm,leaf_wetness_pct,8,4.0,0.006545239196525655,past,False,False,no usable signal
+rainfall_mm,leaf_wetness_pct,9,4.5,-0.014089351786042825,past,False,False,no usable signal
+rainfall_mm,leaf_wetness_pct,10,5.0,0.00850740741504515,past,False,False,no usable signal
+rainfall_mm,leaf_wetness_pct,11,5.5,0.0022043996693266537,past,False,False,no usable signal
+rainfall_mm,leaf_wetness_pct,12,6.0,-0.019518160468175814,past,False,False,no usable signal
