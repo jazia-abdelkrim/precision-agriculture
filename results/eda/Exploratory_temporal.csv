@@ -1,0 +1,84 @@
+section,item,value,interpretation
+time,rows,15000,
+time,start,2024-01-01 00:00:00,
+time,end,2024-11-08 11:30:00,
+time,duplicate_timestamps,0,
+time,non_30min_intervals,0,
+time,regular,True,48 rows = 24 h
+time,dev_end,2024-09-06 23:30:00,12000 rows
+time,test_period_if_80/20,2024-09-07 00:00:00 -> 2024-11-08 11:30:00,minus 48 gap rows
+spatial,sensor_x_zone_chi2_p,0.060662021685909145,large p = sensors spread over zones independently
+spatial,zones_per_sensor_min,5,
+spatial,zones_per_sensor_max,5,
+spatial,within_sensor_coord_std_ratio,0.999,~1 = coords do not identify a sensor
+spatial,zone_bbox_mean_IoU,0.999,~1 = zones cover the same area
+spatial,coords->sensor bal.acc,0.032,chance 0.033
+spatial,coords->zone bal.acc,0.2,chance 0.200
+spatial,coords->target bal.acc,0.197,chance 0.200
+spatial,target_vs_sensor_cramersV,0.043,p=0.673
+spatial,target_vs_zone_cramersV,0.016,p=0.492
+spatial,P(same sensor in consecutive rows),0.033,random would be 0.033
+spatial,median_revisit_hours_per_sensor,10.5,per-sensor lags are sparse
+tests,air_temperature_c|ADF_p,0.0,stationary
+tests,air_temperature_c|KPSS_p,0.1,stationary
+tests,air_temperature_c|acf_lag1,0.837,effect size: |r| < 0.05 = practically none
+tests,air_temperature_c|acf_lag48,0.848,daily cycle if clearly > 0
+tests,air_temperature_c|LjungBox_p_lag1/48,0/0,p<0.05 = autocorrelation
+tests,relative_humidity_pct|ADF_p,0.0,stationary
+tests,relative_humidity_pct|KPSS_p,0.1,stationary
+tests,relative_humidity_pct|acf_lag1,0.682,effect size: |r| < 0.05 = practically none
+tests,relative_humidity_pct|acf_lag48,0.693,daily cycle if clearly > 0
+tests,relative_humidity_pct|LjungBox_p_lag1/48,0/0,p<0.05 = autocorrelation
+tests,soil_moisture_pct|ADF_p,0.0,stationary
+tests,soil_moisture_pct|KPSS_p,0.1,stationary
+tests,soil_moisture_pct|acf_lag1,-0.005,effect size: |r| < 0.05 = practically none
+tests,soil_moisture_pct|acf_lag48,0.007,daily cycle if clearly > 0
+tests,soil_moisture_pct|LjungBox_p_lag1/48,0.51/0.397,p<0.05 = autocorrelation
+tests,soil_temperature_c|ADF_p,0.0,stationary
+tests,soil_temperature_c|KPSS_p,0.1,stationary
+tests,soil_temperature_c|acf_lag1,0.777,effect size: |r| < 0.05 = practically none
+tests,soil_temperature_c|acf_lag48,0.788,daily cycle if clearly > 0
+tests,soil_temperature_c|LjungBox_p_lag1/48,0/0,p<0.05 = autocorrelation
+tests,solar_radiation_w_m2|ADF_p,0.0,stationary
+tests,solar_radiation_w_m2|KPSS_p,0.1,stationary
+tests,solar_radiation_w_m2|acf_lag1,0.921,effect size: |r| < 0.05 = practically none
+tests,solar_radiation_w_m2|acf_lag48,0.947,daily cycle if clearly > 0
+tests,solar_radiation_w_m2|LjungBox_p_lag1/48,0/0,p<0.05 = autocorrelation
+tests,rainfall_mm|ADF_p,0.0,stationary
+tests,rainfall_mm|KPSS_p,0.1,stationary
+tests,rainfall_mm|acf_lag1,0.005,effect size: |r| < 0.05 = practically none
+tests,rainfall_mm|acf_lag48,-0.01,daily cycle if clearly > 0
+tests,rainfall_mm|LjungBox_p_lag1/48,0.509/0.455,p<0.05 = autocorrelation
+tests,co2_ppm|ADF_p,0.0,stationary
+tests,co2_ppm|KPSS_p,0.1,stationary
+tests,co2_ppm|acf_lag1,0.009,effect size: |r| < 0.05 = practically none
+tests,co2_ppm|acf_lag48,0.022,daily cycle if clearly > 0
+tests,co2_ppm|LjungBox_p_lag1/48,0.277/0.0509,p<0.05 = autocorrelation
+tests,evapotranspiration_mm|ADF_p,0.0,stationary
+tests,evapotranspiration_mm|KPSS_p,0.1,stationary
+tests,evapotranspiration_mm|acf_lag1,0.936,effect size: |r| < 0.05 = practically none
+tests,evapotranspiration_mm|acf_lag48,0.954,daily cycle if clearly > 0
+tests,evapotranspiration_mm|LjungBox_p_lag1/48,0/0,p<0.05 = autocorrelation
+tests,leaf_wetness_pct|ADF_p,0.0,stationary
+tests,leaf_wetness_pct|KPSS_p,0.1,stationary
+tests,leaf_wetness_pct|acf_lag1,0.28,effect size: |r| < 0.05 = practically none
+tests,leaf_wetness_pct|acf_lag48,0.276,daily cycle if clearly > 0
+tests,leaf_wetness_pct|LjungBox_p_lag1/48,7.92e-257/0,p<0.05 = autocorrelation
+target,transition_cramersV,0.138,~0 = y_t independent of y_{t-1}
+target,transition_chi2_p,5.880220024023419e-235,
+cycles,target_vs_hour_cramersV,0.315,p=0
+cycles,target_vs_month_cramersV,0.025,p=0.628
+cycles,target_vs_weekday_cramersV,0.013,p=0.994
+drift,target_by_month_cramersV,0.025,p=0.628
+drift,target_dev_vs_late_cramersV,0.011,p=0.759
+drift,max_KS_dev_vs_late,soil_ph: 0.029,KS < ~0.05 = no covariate shift
+leadlag,noise_threshold_|r|,0.0367,
+leadlag,past_lags_selected,12,
+leadlag,max_|r|_past_lag_vs_class,0.312,
+task,current features|h=0,0.993,bal.acc 0.994
+task,current features|h=1,0.255,bal.acc 0.259
+task,current features|h=2,0.24,bal.acc 0.246
+task,current features|h=4,0.199,bal.acc 0.215
+task,current features|h=12,0.226,bal.acc 0.242
+task,current features|h=48,0.252,bal.acc 0.258
+task,current + lag1/lag2/roll6|h=0,0.995,bal.acc 0.995
