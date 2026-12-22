@@ -31,7 +31,28 @@
             </Attribute>
           </value>
         </entry>
+        <entry key="\results\eda\covariate_drift_dev_vs_late.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
         <entry key="\results\eda\data_quality_report.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\results\eda\lead_lag_analysis.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\results\eda\spatial_diagnostics.csv">
           <value>
             <Attribute>
               <option name="separator" value="," />
