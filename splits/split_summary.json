@@ -1,0 +1,42 @@
+{
+  "rule": "chronological: development | 24h gap (48 rows) | final test = last 3000 rows",
+  "n_total": 15000,
+  "n_development": 11952,
+  "n_gap": 48,
+  "n_test": 3000,
+  "gap_rows": 48,
+  "gap_hours": 24,
+  "boundaries": {
+    "development": [
+      "2024-01-01 00:00:00",
+      "2024-09-05 23:30:00"
+    ],
+    "gap": [
+      "2024-09-06 00:00:00",
+      "2024-09-06 23:30:00"
+    ],
+    "test": [
+      "2024-09-07 00:00:00",
+      "2024-11-08 11:30:00"
+    ]
+  },
+  "row_id_ranges": {
+    "development": [
+      0,
+      11951
+    ],
+    "gap": [
+      11952,
+      11999
+    ],
+    "test": [
+      12000,
+      14999
+    ]
+  },
+  "dataset_version": {
+    "source_sha256": "f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2",
+    "script_version": "1.0"
+  },
+  "note": "The test set is used only for the final evaluation (never for features, thresholds, hyperparameters or model choice). It evaluates future-time prediction only; it does not evaluate new-location generalisation."
+}
