@@ -1,0 +1,14 @@
+{
+  "groupings": [
+    "sensor_node_id",
+    "field_zone"
+  ],
+  "n_splits": 5,
+  "splitter": "sklearn GroupKFold (deterministic)",
+  "population": "development rows only (dev_index.csv)",
+  "interpretation": "Group-disjoint folds only. NOT evidence of generalisation to unseen physical locations: sensor IDs and zones are not stable locations (see spatial_group_decision.md).",
+  "dataset_version": {
+    "source_sha256": "f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2",
+    "script_version": "1.0"
+  }
+}
