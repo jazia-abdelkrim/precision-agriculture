@@ -1,0 +1,11 @@
+check,passed,detail
+loaded folds use development rows only,True,
+no test row in the modelling table,True,dev=11952 test=3000
+fold counts as expected,True,
+5-fold stratified: train/val disjoint,True,
+5-fold stratified: each row validated once,True,
+temporal: gap rows excluded from train and validation,True,
+no id / target / group / coordinate column used as a feature,True,
+lag/rolling features contain no future information,True,perturbing later rows leaves earlier features unchanged
+"imputer, clipper, scaler, encoder, resampler fitted on training rows only",True,"by construction: all inside the Pipeline, fit() receives the training rows of each fold"
+test set not loaded or evaluated in Step 11,True,only dev_index.csv rows are read

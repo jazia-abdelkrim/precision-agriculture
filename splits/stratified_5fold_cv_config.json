@@ -1,0 +1,9 @@
+{
+  "n_splits": 5,
+  "n_repeats": 1,
+  "random_seed": 42,
+  "shuffle": true,
+  "target_column": "environmental_condition",
+  "population": "development rows only",
+  "note": "Step 11 reference; Step 6 files are the 10x3 version"
+}
