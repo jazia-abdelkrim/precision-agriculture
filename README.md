@@ -1,7 +1,7 @@
 # Precision Agriculture: Part 1 
 
-Mini-project on `precision_agriculture_dataset.csv` (15,000 rows, 32 columns).
-Students : SACI Zhour & ABDELKRIM Jazia
+Mini-project on `precision_agriculture_dataset.csv` (15,000 rows, 32 columns).   
+**Students** : SACI Zhour & ABDELKRIM Jazia
 
 **Target:** `environmental_condition`
 
